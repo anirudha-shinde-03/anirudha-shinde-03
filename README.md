@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi, I'm Anirudha Shinde 👋
 
-<!--
-**anirudha-shinde-03/anirudha-shinde-03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year B.Tech Student | Artificial Intelligence & Data Science
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a beginner programmer passionate about technology, Artificial Intelligence, Machine Learning, and Data Science.
+
+🚀 Currently Learning
+
+- Python Programming
+- Programming Fundamentals
+- Git & GitHub
+- Exploring Artificial Intelligence and Machine Learning
+
+🎯 My Goals
+
+- Build strong programming fundamentals.
+- Develop practical projects.
+- Explore Data Science and Machine Learning.
+- Continuously learn and improve my technical skills.
+
+🛠️ Technologies
+
+- Python (Learning)
+
+📌 My Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Problem Solving
+
+🌱 My Journey
+
+I'm starting my engineering journey and building my skills one project at a time.
+
+Thanks for visiting my profile! ⭐
